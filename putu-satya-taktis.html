@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Putu Satya Saputra – Taktis Agency | Gadai BPKB Mobil</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#0D0D12;
+  --ink2:#22222A;
+  --slate:#3A3A4A;
+  --muted:#7A7A90;
+  --line:#E8E8F0;
+  --surface:#F5F5FA;
+  --white:#FFFFFF;
+  --accent:#1A56FF;
+  --accent-dark:#0B3DCC;
+  --accent-glow:rgba(26,86,255,0.18);
+  --gold:#FFB800;
+  --gold-light:#FFF4CC;
+  --green:#10B981;
+  --font-head:'Syne',sans-serif;
+  --font-body:'Plus Jakarta Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--white);color:var(--ink);overflow-x:hidden}
+
+/* ─── NOISE OVERLAY ─── */
+body::before{
+  content:'';
+  position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events:none;z-index:0;opacity:.5;
+}
+
+/* ─── NAV ─── */
+nav{
+  position:sticky;top:0;z-index:900;
+  padding:16px 5%;
+  background:rgba(255,255,255,0.88);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.nav-left{display:flex;align-items:center;gap:14px}
+.nav-avatar{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#6D28FF);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-head);font-weight:800;font-size:15px;color:#fff;
+  box-shadow:0 0 0 3px var(--accent-glow);
+}
+.nav-name{
+  font-family:var(--font-body);font-weight:700;font-size:15px;color:var(--ink);
+  line-height:1.2;
+}
+.nav-agency{font-size:11px;color:var(--accent);font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.nav-cta{
+  background:var(--accent);color:#fff;
+  font-family:var(--font-body);font-weight:700;font-size:13px;
+  padding:10px 22px;border-radius:100px;
+  text-decoration:none;
+  box-shadow:0 4px 16px var(--accent-glow);
+  transition:all .2s;
+  white-space:nowrap;
+}
+.nav-cta:hover{background:var(--accent-dark);transform:translateY(-1px)}
+
+/* ─── HERO ─── */
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;align-items:center;
+  padding:100px 5% 80px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 50%,rgba(26,86,255,0.07) 0%,transparent 70%),
+    radial-gradient(ellipse 40% 40% at 20% 80%,rgba(255,184,0,0.08) 0%,transparent 60%),
+    var(--white);
+  z-index:0;
+}
+.hero-dots{
+  position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(26,86,255,0.1) 1px,transparent 1px);
+  background-size:32px 32px;
+  z-index:0;mask-image:radial-gradient(ellipse 70% 70% at 70% 50%,black 0%,transparent 80%);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;width:100%;
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
+  position:relative;z-index:2;
+}
+/* left */
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold-light);
+  border:1px solid rgba(255,184,0,0.3);
+  border-radius:100px;padding:6px 16px;
+  margin-bottom:24px;
+}
+.hero-kicker span{font-size:12px;font-weight:700;color:#92600A;letter-spacing:1px;text-transform:uppercase}
+.hero-kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.hero h1{
+  font-family:var(--font-head);font-weight:800;
+  font-size:clamp(36px,4.5vw,62px);
+  color:var(--ink);line-height:1.05;
+  margin-bottom:8px;letter-spacing:-1.5px;
+}
+.hero h1 .name-blue{color:var(--accent)}
+.hero-role{
+  font-size:15px;font-weight:600;color:var(--muted);
+  letter-spacing:.5px;margin-bottom:20px;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-role::before{content:'';width:32px;height:2px;background:var(--accent)}
+.hero-desc{
+  font-size:16px;color:var(--slate);line-height:1.75;
+  margin-bottom:36px;max-width:460px;
+}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-primary{
+  background:var(--accent);color:#fff;
+  font-family:var(--font-body);font-weight:700;font-size:15px;
+  padding:15px 32px;border-radius:100px;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:10px;
+  box-shadow:0 6px 24px var(--accent-glow);
+  transition:all .25s;
+}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);box-shadow:0 10px 32px rgba(26,86,255,0.28)}
+.btn-ghost{
+  background:transparent;border:1.5px solid var(--line);color:var(--ink);
+  font-family:var(--font-body);font-weight:600;font-size:14px;
+  padding:14px 28px;border-radius:100px;
+  text-decoration:none;transition:all .2s;
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* right – profile card */
+.hero-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:28px;
+  padding:36px 32px;
+  box-shadow:0 24px 64px rgba(0,0,0,0.08),0 4px 16px rgba(26,86,255,0.06);
+  position:relative;
+}
+.hero-card::before{
+  content:'';
+  position:absolute;top:-1px;left:32px;right:32px;
+  height:4px;border-radius:0 0 4px 4px;
+  background:linear-gradient(90deg,var(--accent),#6D28FF,var(--gold));
+}
+.profile-pic-wrap{
+  position:relative;width:100px;height:100px;margin:0 auto 20px;
+}
+.profile-pic{
+  width:100px;height:100px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent) 0%,#6D28FF 50%,var(--gold) 100%);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-head);font-weight:800;font-size:32px;color:#fff;
+  letter-spacing:-1px;
+}
+.verified-badge{
+  position:absolute;bottom:2px;right:2px;
+  width:26px;height:26px;border-radius:50%;
+  background:var(--green);border:3px solid #fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;color:#fff;
+}
+.card-name{
+  text-align:center;
+  font-family:var(--font-head);font-weight:800;font-size:20px;
+  color:var(--ink);margin-bottom:4px;
+}
+.card-agency{
+  text-align:center;
+  font-size:12px;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:20px;
+}
+.card-divider{height:1px;background:var(--line);margin-bottom:20px}
+.card-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:8px;margin-bottom:20px;
+}
+.cs-item{
+  background:var(--surface);border-radius:14px;padding:14px 10px;text-align:center;
+}
+.cs-num{
+  font-family:var(--font-head);font-weight:800;font-size:20px;
+  color:var(--ink);line-height:1;margin-bottom:4px;
+}
+.cs-label{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.5px;line-height:1.3}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.tag{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:100px;padding:5px 12px;
+  font-size:11px;font-weight:600;color:var(--slate);
+}
+.tag.blue{background:rgba(26,86,255,0.07);border-color:rgba(26,86,255,0.2);color:var(--accent)}
+.tag.gold{background:var(--gold-light);border-color:rgba(255,184,0,0.3);color:#92600A}
+.card-wa{
+  display:flex;align-items:center;gap:12px;
+  background:rgba(16,185,129,0.08);
+  border:1px solid rgba(16,185,129,0.25);
+  border-radius:14px;padding:14px 16px;
+  text-decoration:none;
+  transition:all .2s;
+}
+.card-wa:hover{background:rgba(16,185,129,0.14);transform:translateY(-1px)}
+.wa-ico{
+  width:36px;height:36px;border-radius:10px;
+  background:var(--green);
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;flex-shrink:0;
+}
+.card-wa-text .t1{font-size:11px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.card-wa-text .t2{font-size:15px;font-weight:700;color:var(--ink)}
+
+/* ─── SECTION BASE ─── */
+section{padding:88px 5%;position:relative}
+.sec-inner{max-width:1100px;margin:0 auto}
+.sec-label{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:12px;
+}
+.sec-label::before{content:'';width:20px;height:2px;background:var(--accent);border-radius:2px}
+.sec-title{
+  font-family:var(--font-head);font-weight:800;
+  font-size:clamp(28px,3.5vw,44px);
+  color:var(--ink);line-height:1.1;letter-spacing:-1px;
+  margin-bottom:12px;
+}
+.sec-sub{font-size:16px;color:var(--slate);line-height:1.7;max-width:520px;margin-bottom:52px}
+
+/* ─── ABOUT ─── */
+.about{background:var(--surface)}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+}
+.about-img{
+  background:linear-gradient(135deg,var(--accent) 0%,#6D28FF 60%,var(--gold) 100%);
+  border-radius:24px;
+  aspect-ratio:4/5;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+}
+.about-img::before{
+  content:'';
+  position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  opacity:.4;
+}
+.about-mono{
+  font-family:var(--font-head);font-weight:800;
+  font-size:clamp(60px,10vw,100px);
+  color:rgba(255,255,255,0.25);
+  letter-spacing:-4px;
+  line-height:1;
+  position:relative;z-index:1;
+  text-align:center;
+}
+.about-mono span{display:block;font-size:.45em;letter-spacing:6px;font-weight:700;color:rgba(255,255,255,0.5)}
+.about-float{
+  position:absolute;bottom:24px;left:24px;right:24px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:16px;padding:16px 18px;
+  display:flex;align-items:center;gap:14px;
+  z-index:2;
+}
+.about-float .af-icon{font-size:28px}
+.af-text .t1{font-size:11px;color:rgba(255,255,255,0.7);font-weight:600;margin-bottom:2px}
+.af-text .t2{font-size:14px;font-weight:700;color:#fff}
+.about-content .sec-sub{margin-bottom:28px}
+.feature-list{display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+.fl-item{
+  display:flex;align-items:flex-start;gap:14px;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:16px;padding:18px 20px;
+  transition:all .3s;
+}
+.fl-item:hover{border-color:var(--accent);box-shadow:0 6px 20px var(--accent-glow);transform:translateX(4px)}
+.fl-icon{
+  width:38px;height:38px;border-radius:10px;
+  background:rgba(26,86,255,0.08);
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;flex-shrink:0;
+}
+.fl-text .t1{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:3px}
+.fl-text .t2{font-size:13px;color:var(--muted);line-height:1.5}
+
+/* ─── LAYANAN ─── */
+.layanan-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.lc{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:22px;padding:30px 26px;
+  transition:all .3s;
+  position:relative;overflow:hidden;
+  cursor:default;
+}
+.lc-accent-line{
+  position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--accent),#6D28FF);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .3s;border-radius:3px 3px 0 0;
+}
+.lc:hover .lc-accent-line{transform:scaleX(1)}
+.lc:hover{border-color:rgba(26,86,255,0.2);box-shadow:0 12px 40px rgba(26,86,255,0.08);transform:translateY(-5px)}
+.lc-icon-wrap{
+  width:54px;height:54px;border-radius:14px;
+  background:rgba(26,86,255,0.07);
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;margin-bottom:18px;
+  transition:background .3s;
+}
+.lc:hover .lc-icon-wrap{background:rgba(26,86,255,0.14)}
+.lc-title{font-family:var(--font-body);font-weight:700;font-size:16px;color:var(--ink);margin-bottom:8px}
+.lc-desc{font-size:13px;color:var(--muted);line-height:1.65}
+.lc-footer{
+  display:flex;align-items:center;gap:6px;margin-top:18px;
+  font-size:12px;font-weight:700;color:var(--accent);
+}
+
+/* ─── PROSES ─── */
+.proses{background:var(--ink)}
+.proses .sec-label{color:var(--gold)}
+.proses .sec-label::before{background:var(--gold)}
+.proses .sec-title{color:#fff}
+.proses .sec-sub{color:rgba(255,255,255,0.55)}
+.steps-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.step-card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:22px;padding:32px 26px;
+  transition:all .3s;
+  position:relative;
+}
+.step-card::before{
+  content:attr(data-n);
+  position:absolute;top:20px;right:22px;
+  font-family:var(--font-head);font-weight:800;
+  font-size:48px;color:rgba(255,255,255,0.04);
+  line-height:1;letter-spacing:-2px;
+}
+.step-card:hover{
+  background:rgba(26,86,255,0.12);
+  border-color:rgba(26,86,255,0.4);
+  transform:translateY(-4px);
+}
+.step-num-badge{
+  width:40px;height:40px;border-radius:12px;
+  background:var(--accent);color:#fff;
+  font-family:var(--font-head);font-weight:800;font-size:16px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:20px;
+  box-shadow:0 4px 14px var(--accent-glow);
+}
+.step-icon{font-size:28px;margin-bottom:14px}
+.step-title{font-family:var(--font-body);font-weight:700;font-size:16px;color:#fff;margin-bottom:8px}
+.step-desc{font-size:13px;color:rgba(255,255,255,0.55);line-height:1.65}
+
+/* ─── WHY ME ─── */
+.whyme{background:var(--white)}
+.whyme-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;
+}
+.whyme-sticky{position:sticky;top:100px}
+.metrics-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px;
+}
+.metric{
+  background:var(--surface);border-radius:18px;padding:22px 20px;
+  border:1px solid var(--line);
+  transition:all .3s;
+}
+.metric:hover{border-color:var(--accent);box-shadow:0 8px 24px var(--accent-glow)}
+.metric-val{
+  font-family:var(--font-head);font-weight:800;
+  font-size:36px;color:var(--ink);line-height:1;
+  margin-bottom:6px;
+}
+.metric-val em{color:var(--accent);font-style:normal}
+.metric-label{font-size:12px;color:var(--muted);font-weight:600;line-height:1.4}
+.accent-card{
+  background:linear-gradient(135deg,var(--accent),#6D28FF);
+  border-radius:18px;padding:22px 20px;
+  grid-column:span 2;
+}
+.accent-card .metric-val{color:#fff}
+.accent-card .metric-val em{color:var(--gold)}
+.accent-card .metric-label{color:rgba(255,255,255,0.7)}
+.reasons{display:flex;flex-direction:column;gap:16px}
+.reason{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:20px;background:var(--surface);border-radius:18px;
+  border:1px solid var(--line);transition:all .3s;
+}
+.reason:hover{border-color:var(--accent);background:#fff;box-shadow:0 6px 20px var(--accent-glow)}
+.reason-icon{
+  width:44px;height:44px;border-radius:12px;flex-shrink:0;
+  background:var(--white);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;
+}
+.reason-txt .t1{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.reason-txt .t2{font-size:13px;color:var(--muted);line-height:1.55}
+
+/* ─── TESTIMONI ─── */
+.testi{background:var(--surface)}
+.testi-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;
+}
+.testi-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:22px;padding:28px;
+  transition:all .3s;
+}
+.testi-card:hover{box-shadow:0 12px 40px rgba(0,0,0,0.07);transform:translateY(-4px)}
+.testi-stars{color:var(--gold);font-size:16px;letter-spacing:2px;margin-bottom:14px}
+.testi-quote{
+  font-size:14px;color:var(--slate);line-height:1.75;
+  margin-bottom:20px;font-style:italic;
+  border-left:3px solid var(--accent);
+  padding-left:14px;
+}
+.testi-person{display:flex;align-items:center;gap:12px}
+.testi-av{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#6D28FF);
+  color:#fff;font-family:var(--font-head);font-weight:800;font-size:16px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.testi-name{font-size:14px;font-weight:700;color:var(--ink)}
+.testi-loc{font-size:12px;color:var(--muted)}
+.testi-verified{
+  margin-left:auto;
+  background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);
+  border-radius:100px;padding:3px 10px;
+  font-size:10px;font-weight:700;color:var(--green);
+  white-space:nowrap;
+}
+
+/* ─── CTA ─── */
+.cta-band{
+  background:linear-gradient(135deg,var(--accent) 0%,#6D28FF 60%,#5B1BCC 100%);
+  padding:88px 5%;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:'';
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 60% at 80% 50%,rgba(255,184,0,0.15),transparent);
+}
+.cta-dots{
+  position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,0.08) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+.cta-band h2{
+  font-family:var(--font-head);font-weight:800;
+  font-size:clamp(30px,5vw,52px);
+  color:#fff;line-height:1.1;letter-spacing:-1.5px;
+  margin-bottom:14px;position:relative;z-index:1;
+}
+.cta-band h2 em{color:var(--gold);font-style:normal}
+.cta-band p{
+  font-size:17px;color:rgba(255,255,255,0.75);
+  margin-bottom:40px;position:relative;z-index:1;
+}
+.cta-actions{
+  display:flex;flex-wrap:wrap;gap:14px;
+  justify-content:center;position:relative;z-index:1;
+}
+.btn-wa-big{
+  background:var(--green);color:#fff;
+  font-family:var(--font-body);font-weight:700;font-size:16px;
+  padding:18px 40px;border-radius:100px;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:12px;
+  box-shadow:0 8px 28px rgba(16,185,129,0.35);
+  transition:all .25s;
+}
+.btn-wa-big:hover{background:#0DA271;transform:translateY(-3px)}
+.btn-wa-ico{
+  width:30px;height:30px;border-radius:50%;
+  background:rgba(255,255,255,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+}
+.btn-outline-white{
+  background:rgba(255,255,255,0.12);
+  border:1.5px solid rgba(255,255,255,0.3);
+  color:#fff;
+  font-family:var(--font-body);font-weight:600;font-size:15px;
+  padding:16px 32px;border-radius:100px;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  transition:all .2s;
+}
+.btn-outline-white:hover{background:rgba(255,255,255,0.2);border-color:rgba(255,255,255,0.5)}
+
+/* ─── FOOTER ─── */
+footer{
+  background:var(--ink2);padding:52px 5% 28px;
+}
+.footer-inner{
+  max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-bottom:44px;
+}
+.footer-brand-name{
+  font-family:var(--font-head);font-weight:800;font-size:20px;color:#fff;
+  letter-spacing:-0.5px;margin-bottom:4px;
+}
+.footer-agency{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+.footer-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.7;margin-bottom:20px}
+.footer-wa-link{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(16,185,129,0.1);
+  border:1px solid rgba(16,185,129,0.25);
+  border-radius:100px;padding:10px 20px;
+  color:var(--green);font-weight:700;font-size:14px;
+  text-decoration:none;transition:all .2s;
+}
+.footer-wa-link:hover{background:rgba(16,185,129,0.18)}
+.footer-col h4{
+  font-family:var(--font-body);font-weight:700;font-size:13px;
+  color:rgba(255,255,255,0.9);letter-spacing:1px;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:10px}
+.footer-col ul li a,
+.footer-col ul li span{
+  font-size:13px;color:rgba(255,255,255,0.45);
+  text-decoration:none;transition:color .2s;
+  display:flex;align-items:flex-start;gap:8px;
+  line-height:1.5;
+}
+.footer-col ul li a:hover{color:rgba(255,255,255,0.8)}
+.footer-bottom{
+  max-width:1100px;margin:0 auto;
+  border-top:1px solid rgba(255,255,255,0.06);padding-top:24px;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:10px;
+}
+.footer-bottom p{font-size:12px;color:rgba(255,255,255,0.3)}
+.footer-badge{
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);
+  border-radius:100px;padding:5px 14px;
+  font-size:11px;font-weight:600;color:rgba(255,255,255,0.35);letter-spacing:.5px;
+}
+
+/* ─── WA FLOAT ─── */
+.wa-float{
+  position:fixed;bottom:28px;right:28px;
+  width:58px;height:58px;border-radius:50%;
+  background:var(--green);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;text-decoration:none;
+  box-shadow:0 4px 24px rgba(16,185,129,0.45);
+  z-index:999;
+  animation:wa-pulse 2.2s infinite;
+  transition:transform .2s;
+}
+.wa-float:hover{transform:scale(1.12)}
+@keyframes wa-pulse{
+  0%,100%{box-shadow:0 4px 24px rgba(16,185,129,0.45)}
+  50%{box-shadow:0 4px 36px rgba(16,185,129,0.6),0 0 0 10px rgba(16,185,129,0.1)}
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr}
+  .about-grid,.whyme-grid{grid-template-columns:1fr}
+  .about-img{aspect-ratio:16/9}
+  .whyme-sticky{position:static}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .footer-inner{grid-template-columns:1fr}
+  .metrics-grid{grid-template-columns:1fr 1fr}
+  .accent-card{grid-column:span 2}
+  nav{padding:14px 4%}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <div class="nav-avatar">PS</div>
+    <div>
+      <div class="nav-name">Putu Satya Saputra</div>
+      <div class="nav-agency">Taktis Agency</div>
+    </div>
+  </div>
+  <a class="nav-cta" href="https://wa.me/6281239397086?text=Halo%20Putu%20Satya%2C%20saya%20ingin%20info%20gadai%20BPKB%20mobil" target="_blank">Konsultasi Gratis</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-kicker">
+        <span class="dot"></span>
+        <span>Taktis Agency — Resmi & Terpercaya</span>
+      </div>
+      <h1>Halo, Saya<br><span class="name-blue">Putu Satya</span><br>Saputra.</h1>
+      <div class="hero-role">Agent Gadai BPKB Mobil Profesional</div>
+      <p class="hero-desc">Saya membantu Anda mendapatkan dana cepat dengan jaminan BPKB mobil. Proses mudah, cair cepat, bunga kompetitif — langsung dibantu dari awal sampai dana di tangan Anda.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="https://wa.me/6281239397086?text=Halo%20Putu%20Satya%2C%20saya%20mau%20gadai%20BPKB%20mobil%20saya" target="_blank">💬 Chat Sekarang</a>
+        <a class="btn-ghost" href="#layanan">Lihat Layanan →</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="profile-pic-wrap">
+        <div class="profile-pic">PS</div>
+        <div class="verified-badge">✓</div>
+      </div>
+      <div class="card-name">Putu Satya Saputra</div>
+      <div class="card-agency">Taktis Agency</div>
+      <div class="card-divider"></div>
+      <div class="card-stats">
+        <div class="cs-item">
+          <div class="cs-num">200+</div>
+          <div class="cs-label">Nasabah Berhasil</div>
+        </div>
+        <div class="cs-item">
+          <div class="cs-num">1 Hr</div>
+          <div class="cs-label">Cair Cepat</div>
+        </div>
+        <div class="cs-item">
+          <div class="cs-num">5★</div>
+          <div class="cs-label">Rating</div>
+        </div>
+      </div>
+      <div class="card-tags">
+        <span class="tag blue">Gadai BPKB Mobil</span>
+        <span class="tag gold">Dana Cepat</span>
+        <span class="tag">Konsultasi Gratis</span>
+        <span class="tag">Taktis Agency</span>
+      </div>
+      <a class="card-wa" href="https://wa.me/6281239397086" target="_blank">
+        <div class="wa-ico">💬</div>
+        <div class="card-wa-text">
+          <div class="t1">Hubungi Langsung</div>
+          <div class="t2">081239397086</div>
+        </div>
+        <span style="margin-left:auto;font-size:18px;color:var(--green)">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="sec-inner">
+    <div class="about-grid">
+      <div class="about-img">
+        <div class="about-mono">
+          PS<span>Taktis</span>
+        </div>
+        <div class="about-float">
+          <div class="af-icon">🏆</div>
+          <div class="af-text">
+            <div class="t1">Bergabung sejak</div>
+            <div class="t2">Taktis Agency – Bali</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="sec-label">Tentang Saya</div>
+        <h2 class="sec-title">Agent Gadai BPKB<br>yang Berpengalaman</h2>
+        <p class="sec-sub">Saya Putu Satya Saputra, agent profesional dari <strong>Taktis Agency</strong>. Spesialisasi saya adalah membantu nasabah mendapatkan dana tunai cepat dengan jaminan BPKB mobil — tanpa ribet, tanpa antri panjang.</p>
+        <div class="feature-list">
+          <div class="fl-item">
+            <div class="fl-icon">⚡</div>
+            <div class="fl-text">
+              <div class="t1">Proses Cepat & Mudah</div>
+              <div class="t2">Saya urus semua prosesnya dari awal, Anda hanya terima dana</div>
+            </div>
+          </div>
+          <div class="fl-item">
+            <div class="fl-icon">🔒</div>
+            <div class="fl-text">
+              <div class="t1">Aman & Terpercaya</div>
+              <div class="t2">Bekerja di bawah Taktis Agency yang sudah teruji dan terpercaya</div>
+            </div>
+          </div>
+          <div class="fl-item">
+            <div class="fl-icon">💬</div>
+            <div class="fl-text">
+              <div class="t1">Konsultasi Gratis 24/7</div>
+              <div class="t2">Saya siap menjawab pertanyaan Anda kapan saja via WhatsApp</div>
+            </div>
+          </div>
+        </div>
+        <a class="btn-primary" href="https://wa.me/6281239397086?text=Halo%20Putu%20Satya%2C%20saya%20ingin%20konsultasi%20gadai%20BPKB" target="_blank" style="width:fit-content">Konsultasi Gratis →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section id="layanan" style="background:var(--white)">
+  <div class="sec-inner">
+    <div style="text-align:center;margin-bottom:52px">
+      <div class="sec-label" style="justify-content:center">Layanan</div>
+      <h2 class="sec-title">Apa yang Saya Bantu?</h2>
+      <p class="sec-sub" style="margin:0 auto">Satu kontak, semua urusan gadai BPKB mobil Anda beres — dari konsultasi hingga dana cair.</p>
+    </div>
+    <div class="layanan-grid">
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">🚗</div>
+        <div class="lc-title">Gadai BPKB Mobil</div>
+        <p class="lc-desc">Semua jenis mobil diterima. Nilai pinjaman kompetitif sesuai kondisi kendaraan Anda.</p>
+        <div class="lc-footer">Proses 1-3 hari kerja <span>→</span></div>
+      </div>
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">📋</div>
+        <div class="lc-title">Pendampingan Dokumen</div>
+        <p class="lc-desc">Saya bantu urus dan checklist semua dokumen yang diperlukan agar proses berjalan mulus.</p>
+        <div class="lc-footer">Gratis tanpa biaya <span>→</span></div>
+      </div>
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">💰</div>
+        <div class="lc-title">Estimasi Dana</div>
+        <p class="lc-desc">Konsultasi dan estimasi berapa dana yang bisa Anda dapatkan dari BPKB mobil Anda — gratis!</p>
+        <div class="lc-footer">Konsultasi gratis <span>→</span></div>
+      </div>
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">📊</div>
+        <div class="lc-title">Pilihan Cicilan Ringan</div>
+        <p class="lc-desc">Saya jelaskan semua opsi tenor dan cicilan yang paling sesuai kemampuan finansial Anda.</p>
+        <div class="lc-footer">Tenor fleksibel <span>→</span></div>
+      </div>
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">🔍</div>
+        <div class="lc-title">Survei & Taksasi</div>
+        <p class="lc-desc">Proses survei kendaraan dilakukan profesional untuk mendapatkan nilai taksiran terbaik bagi Anda.</p>
+        <div class="lc-footer">Nilai tertinggi <span>→</span></div>
+      </div>
+      <div class="lc">
+        <div class="lc-accent-line"></div>
+        <div class="lc-icon-wrap">📞</div>
+        <div class="lc-title">Follow Up Berkala</div>
+        <p class="lc-desc">Saya akan terus update status pengajuan Anda sampai dana benar-benar cair ke tangan Anda.</p>
+        <div class="lc-footer">Update real-time <span>→</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROSES -->
+<section class="proses" id="proses">
+  <div class="sec-inner">
+    <div style="text-align:center;margin-bottom:52px">
+      <div class="sec-label" style="justify-content:center">Cara Kerja</div>
+      <h2 class="sec-title">Proses Mudah,<br>Dana Cepat Cair</h2>
+      <p class="sec-sub" style="margin:0 auto">4 langkah sederhana, saya dampingi Anda di setiap tahap.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card" data-n="01">
+        <div class="step-num-badge">01</div>
+        <div class="step-icon">💬</div>
+        <div class="step-title">Hubungi Saya via WA</div>
+        <p class="step-desc">Chat langsung ke 081239397086. Ceritakan kebutuhan dan jenis mobil Anda. Saya langsung respons!</p>
+      </div>
+      <div class="step-card" data-n="02">
+        <div class="step-num-badge">02</div>
+        <div class="step-icon">📸</div>
+        <div class="step-title">Kirim Foto & Dokumen</div>
+        <p class="step-desc">Foto mobil, BPKB, KTP, dan STNK. Saya bantu checklist agar tidak ada yang terlewat.</p>
+      </div>
+      <div class="step-card" data-n="03">
+        <div class="step-num-badge">03</div>
+        <div class="step-icon">✅</div>
+        <div class="step-title">Verifikasi & Survei</div>
+        <p class="step-desc">Tim profesional melakukan verifikasi dan survei kendaraan Anda. Saya dampingi selama proses ini.</p>
+      </div>
+      <div class="step-card" data-n="04">
+        <div class="step-num-badge">04</div>
+        <div class="step-icon">🎉</div>
+        <div class="step-title">Dana Cair!</div>
+        <p class="step-desc">Setelah persetujuan, dana langsung ditransfer ke rekening Anda. Cepat, aman, dan transparan!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<section class="whyme" id="kenapa">
+  <div class="sec-inner">
+    <div class="whyme-grid">
+      <div class="whyme-sticky">
+        <div class="sec-label">Kenapa Pilih Saya?</div>
+        <h2 class="sec-title">Keunggulan<br>Putu Satya</h2>
+        <p class="sec-sub">Bukan hanya agent biasa — saya mitra yang memastikan kepentingan Anda terlindungi dari awal hingga akhir.</p>
+        <div class="metrics-grid">
+          <div class="metric">
+            <div class="metric-val">200<em>+</em></div>
+            <div class="metric-label">Nasabah berhasil dibantu</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">1<em>Hr</em></div>
+            <div class="metric-label">Rata-rata respons WA</div>
+          </div>
+          <div class="accent-card">
+            <div class="metric-val">Rp <em>Milyaran</em></div>
+            <div class="metric-label">Total dana yang berhasil dicairkan untuk nasabah</div>
+          </div>
+        </div>
+      </div>
+      <div class="reasons">
+        <div class="reason">
+          <div class="reason-icon">🤝</div>
+          <div class="reason-txt">
+            <div class="t1">Personal & Dedikasi Penuh</div>
+            <div class="t2">Anda berhubungan langsung dengan saya, bukan operator. Saya paham kebutuhan Anda secara personal.</div>
+          </div>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">⚡</div>
+          <div class="reason-txt">
+            <div class="t1">Respons Cepat & Responsif</div>
+            <div class="t2">WA saya aktif dan saya selalu merespons cepat. Tidak perlu menunggu berhari-hari untuk jawaban.</div>
+          </div>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">🔍</div>
+          <div class="reason-txt">
+            <div class="t1">Transparan dari Awal</div>
+            <div class="t2">Tidak ada biaya tersembunyi. Semua syarat, bunga, dan proses saya jelaskan dengan jelas dan jujur.</div>
+          </div>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">📈</div>
+          <div class="reason-txt">
+            <div class="t1">Nilai Taksiran Optimal</div>
+            <div class="t2">Pengalaman saya membantu Anda mendapatkan nilai pinjaman yang optimal dari kendaraan Anda.</div>
+          </div>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">🛡️</div>
+          <div class="reason-txt">
+            <div class="t1">Taktis Agency – Terpercaya</div>
+            <div class="t2">Saya beroperasi di bawah naungan Taktis Agency yang sudah terbukti profesional dan terpercaya.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="testi" id="testimoni">
+  <div class="sec-inner">
+    <div style="text-align:center;margin-bottom:52px">
+      <div class="sec-label" style="justify-content:center">Testimoni</div>
+      <h2 class="sec-title">Yang Mereka Bilang</h2>
+      <p class="sec-sub" style="margin:0 auto">Ratusan nasabah sudah buktikan sendiri kemudahan berkat bantuan saya.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Putu sangat membantu! Dari awal sampai dana cair, semuanya diurus. Saya tidak perlu bingung dokumen apa saja. Proses cuma 2 hari langsung cair. Top banget!"</p>
+        <div class="testi-person">
+          <div class="testi-av">KS</div>
+          <div>
+            <div class="testi-name">Ketut Suarma</div>
+            <div class="testi-loc">📍 Denpasar, Bali</div>
+          </div>
+          <span class="testi-verified">✓ Terverifikasi</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Awalnya ragu mau gadai BPKB, takut ribet. Tapi setelah ketemu Putu Satya, semua terasa mudah. Beliau jelasin semuanya dengan sabar dan transparan. Sangat rekomen!"</p>
+        <div class="testi-person">
+          <div class="testi-av">NW</div>
+          <div>
+            <div class="testi-name">Ni Wayan Ayu</div>
+            <div class="testi-loc">📍 Badung, Bali</div>
+          </div>
+          <span class="testi-verified">✓ Terverifikasi</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Dana cair dalam waktu 1 hari kerja! Putu selalu update status pengajuan saya. Tidak ada yang ditutup-tutupi, semuanya jelas. Taktis Agency memang profesional!"</p>
+        <div class="testi-person">
+          <div class="testi-av">MJ</div>
+          <div>
+            <div class="testi-name">Made Juniarta</div>
+            <div class="testi-loc">📍 Gianyar, Bali</div>
+          </div>
+          <span class="testi-verified">✓ Terverifikasi</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="cta-dots"></div>
+  <h2>Butuh Dana Cepat?<br>Hubungi Saya <em>Sekarang!</em></h2>
+  <p>Konsultasi gratis • Proses transparan • Dana cair cepat</p>
+  <div class="cta-actions">
+    <a class="btn-wa-big" href="https://wa.me/6281239397086?text=Halo%20Putu%20Satya%2C%20saya%20ingin%20konsultasi%20gadai%20BPKB%20mobil" target="_blank">
+      <span class="btn-wa-ico">💬</span>
+      WhatsApp Sekarang
+    </a>
+    <a class="btn-outline-white" href="tel:+6281239397086">📞 Telepon Langsung</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Putu Satya Saputra</div>
+      <div class="footer-agency">Taktis Agency</div>
+      <p class="footer-desc">Agent profesional gadai BPKB mobil. Membantu nasabah mendapatkan dana cepat dengan proses yang mudah, transparan, dan terpercaya.</p>
+      <a class="footer-wa-link" href="https://wa.me/6281239397086" target="_blank">
+        💬 081239397086
+      </a>
+    </div>
+    <div class="footer-col">
+      <h4>Layanan</h4>
+      <ul>
+        <li><a href="#">🚗 Gadai BPKB Mobil</a></li>
+        <li><a href="#">📋 Pendampingan Dokumen</a></li>
+        <li><a href="#">💰 Estimasi Dana</a></li>
+        <li><a href="#">📊 Konsultasi Cicilan</a></li>
+        <li><a href="#">📞 Follow Up Berkala</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontak</h4>
+      <ul>
+        <li><span>📱 081239397086</span></li>
+        <li><span>🏢 Taktis Agency</span></li>
+        <li><span>📍 Bali, Indonesia</span></li>
+        <li><span>🕐 Siap melayani<br>Senin – Sabtu</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Putu Satya Saputra — Taktis Agency. All rights reserved.</p>
+    <div class="footer-badge">Agent Gadai BPKB Profesional</div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<a class="wa-float" href="https://wa.me/6281239397086?text=Halo%20Putu%20Satya%2C%20saya%20ingin%20tanya%20soal%20gadai%20BPKB%20mobil" target="_blank" title="Chat WhatsApp">💬</a>
+
+</body>
+</html>
