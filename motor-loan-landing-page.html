@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinjaman BPKB Motor - Dana Cepat & Mudah | YourBrand Finance</title>
+    <meta name="description" content="Ajukan pinjaman jaminan BPKB motor dengan bunga rendah mulai 2.25%. Proses cepat, cair tanpa potongan. Tenor hingga 24 bulan.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0056B3;
+            --primary-dark: #004494;
+            --secondary: #FF6B35;
+            --accent: #FFD93D;
+            --success: #28A745;
+            --text: #333333;
+            --text-light: #666666;
+            --bg-light: #F8F9FA;
+            --border: #E0E0E0;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(255,107,53,0.4);
+        }
+
+        .btn-primary:hover {
+            background: #E55A2B;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.5);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        .btn-large {
+            padding: 18px 40px;
+            font-size: 18px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 140px 0 80px;
+            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.05" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-badges {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-trust {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Trust Section */
+        .trust {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .trust-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .trust-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .trust-card h3 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-card p {
+            color: var(--text-light);
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 80px 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            background: var(--white);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .benefit-card:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Steps Section */
+        .steps {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+        }
+
+        .step-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Simulator Section */
+        .simulator {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .simulator-box {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-lg);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .sim-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .sim-amount {
+            background: var(--primary);
+            color: var(--white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .sim-amount small {
+            display: block;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+        }
+
+        .sim-amount strong {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .sim-form {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .form-group select,
+        .form-group input {
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .range-container {
+            margin: 1rem 0;
+        }
+
+        .range-value {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: var(--border);
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--secondary);
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .sim-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .sim-buttons .btn {
+            flex: 1;
+        }
+
+        .sim-result {
+            display: none;
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+            text-align: center;
+            animation: slideIn 0.5s ease;
+        }
+
+        .sim-result.show {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .result-item {
+            margin-bottom: 1rem;
+        }
+
+        .result-item small {
+            display: block;
+            color: var(--text-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .result-item strong {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        /* Requirements Section */
+        .requirements {
+            padding: 80px 0;
+        }
+
+        .req-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .req-card {
+            background: var(--white);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .req-card h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .req-card ul {
+            list-style: none;
+        }
+
+        .req-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .req-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        .documents {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 12px;
+        }
+
+        .documents h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .doc-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .doc-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem;
+            background: var(--white);
+            border-radius: 8px;
+        }
+
+        .doc-item i {
+            color: var(--secondary);
+            font-size: 1.2rem;
+        }
+
+        /* Info Table Section */
+        .info-table {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .table-container {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .info-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info-table tr {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .info-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .info-table td {
+            padding: 1rem;
+        }
+
+        .info-table td:first-child {
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .info-table td:last-child {
+            text-align: right;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-size: 6rem;
+            color: var(--primary);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+        }
+
+        .testimonial-card blockquote {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            color: var(--text);
+        }
+
+        .testimonial-card cite {
+            font-weight: 700;
+            color: var(--primary);
+            font-style: normal;
+        }
+
+        .testimonial-card cite small {
+            display: block;
+            font-weight: 400;
+            color: var(--text-light);
+            margin-top: 0.25rem;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: var(--bg-light);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            display: none;
+            color: var(--text-light);
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+            display: block;
+            padding: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            opacity: 1;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            text-align: center;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .language-switcher {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--white);
+            border-radius: 50px;
+            box-shadow: var(--shadow-lg);
+            padding: 0.5rem;
+            z-index: 999;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero {
+                padding: 100px 0 60px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .simulator-box {
+                padding: 1.5rem;
+            }
+
+            .sim-amount strong {
+                font-size: 1.8rem;
+            }
+
+            .sim-buttons {
+                flex-direction: column;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .hero-cta .btn {
+                width: 100%;
+            }
+
+            .trust-grid,
+            .benefits-grid,
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-section h2 {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: var(--white);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: var(--shadow-lg);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Disclaimer */
+        .disclaimer {
+            background: #FFF3CD;
+            border-left: 4px solid #FFC107;
+            padding: 1rem;
+            margin: 2rem 0;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">YourBrand<span>Finance</span></a>
+            <ul class="nav-links">
+                <li><a href="#benefits" data-i18n="nav_benefits">Keunggulan</a></li>
+                <li><a href="#simulator" data-i18n="nav_simulator">Simulasi</a></li>
+                <li><a href="#requirements" data-i18n="nav_requirements">Persyaratan</a></li>
+                <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+                <li><a href="#contact" class="btn btn-primary" data-i18n="nav_apply">Ajukan Sekarang</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-i18n="hero_title">Butuh Dana Tunai Untuk Modal Usaha?</h1>
+                <p data-i18n="hero_subtitle">BFI Finance siap membantu Anda</p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-check-circle"></i> <span data-i18n="badge_1">Pengajuan cepat disetujui</span></span>
+                    <span class="badge"><i class="fas fa-calendar"></i> <span data-i18n="badge_2">Tenor panjang sampai 24 bulan</span></span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#apply" class="btn btn-primary btn-large" data-i18n="btn_apply">Ajukan Sekarang</a>
+                    <a href="#simulator" class="btn btn-outline btn-large" data-i18n="btn_simulate">Hitung Simulasi</a>
+                </div>
+                <div class="hero-trust">
+                    <i class="fas fa-shield-alt"></i>
+                    <span data-i18n="trust_text">Berizin dan diawasi oleh Otoritas Jasa Keuangan</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust">
+        <div class="container">
+            <h2 class="section-title" data-i18n="trust_title">Perusahaan Pembiayaan Tepercaya di Indonesia</h2>
+            <p class="section-subtitle" data-i18n="trust_subtitle">Lebih dari 40 tahun melayani masyarakat</p>
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <h3>1982</h3>
+                    <p data-i18n="trust_1">Sejak 1982 - Lebih dari 40 tahun hadir dan melayani</p>
+                </div>
+                <div class="trust-card">
+                    <h3>400K+</h3>
+                    <p data-i18n="trust_2">Konsumen aktif telah memilih kami</p>
+                </div>
+                <div class="trust-card">
+                    <h3>200+</h3>
+                    <p data-i18n="trust_3">Cabang tersebar di seluruh Indonesia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title" data-i18n="benefits_title">Kenapa Harus di YourBrand Finance?</h2>
+            <p class="section-subtitle" data-i18n="benefits_subtitle">Kami siap memenuhi kebutuhan keuangan Anda</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3 data-i18n="benefit_1_title">Cair Tanpa Potongan</h3>
+                    <p data-i18n="benefit_1_desc">Dapatkan dana penuh guna memenuhi kebutuhan Anda</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📉</div>
+                    <h3 data-i18n="benefit_2_title">Bunga Rendah</h3>
+                    <p data-i18n="benefit_2_desc">Bunga flat 2,25% per bulan, suku bunga per tahun mulai 27%</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3 data-i18n="benefit_3_title">Dana Cair Tinggi</h3>
+                    <p data-i18n="benefit_3_desc">Pembiayaan mulai Rp1 juta hingga 80% dari nilai kendaraan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="steps">
+        <div class="container">
+            <h2 class="section-title" data-i18n="steps_title">Langkah-langkah Mudah Pengajuan</h2>
+            <p class="section-subtitle" data-i18n="steps_subtitle">Proses Cepat dan Sederhana!</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 data-i18n="step_1_title">Isi Form Online</h3>
+                    <p data-i18n="step_1_desc">Siapkan data jaminan aset dan data diri Anda</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 data-i18n="step_2_title">Kami Akan Menghubungi</h3>
+                    <p data-i18n="step_2_desc">Konsultasi pinjaman dan penentuan tenor via Call Center</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 data-i18n="step_3_title">Survei & Validasi</h3>
+                    <p data-i18n="step_3_desc">Tim kami lakukan survei dan cek kondisi kendaraan</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3 data-i18n="step_4_title">Pencairan Dana</h3>
+                    <p data-i18n="step_4_desc">Dana cair ke rekening Anda setelah persetujuan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulator Section -->
+    <section class="simulator" id="simulator">
+        <div class="container">
+            <h2 class="section-title" data-i18n="sim_title">Simulasi Pinjaman BPKB Motor</h2>
+            <p class="section-subtitle" data-i18n="sim_subtitle">Rencanakan Pembiayaan Anda — Gratis!</p>
+
+            <div class="simulator-box">
+                <div class="sim-header">
+                    <div class="sim-amount">
+                        <small data-i18n="sim_max_fund">Pencairan Dana Hingga</small>
+                        <strong>Rp 300.000.000</strong>
+                    </div>
+                </div>
+
+                <form class="sim-form" id="loanSimulator">
+                    <div class="form-group">
+                        <label for="domisili" data-i18n="sim_domisili">Alamat Domisili</label>
+                        <select id="domisili" required>
+                            <option value="" data-i18n="sim_select_domisili">Pilih Provinsi</option>
+                            <option value="jakarta">DKI Jakarta</option>
+                            <option value="jabar">Jawa Barat</option>
+                            <option value="jateng">Jawa Tengah</option>
+                            <option value="jatim">Jawa Timur</option>
+                            <option value="banten">Banten</option>
+                            <option value="lainnya" data-i18n="sim_other">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kendaraan" data-i18n="sim_vehicle">Jenis Kendaraan</label>
+                        <select id="kendaraan" required>
+                            <option value="motor" data-i18n="sim_motor">Motor</option>
+                            <option value="mobil" data-i18n="sim_car">Mobil</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label data-i18n="sim_amount_needed">Dana yang Dibutuhkan</label>
+                        <div class="range-container">
+                            <div class="range-value" id="loanAmountDisplay">Rp 50.000.000</div>
+                            <input type="range" id="loanAmount" min="1000000" max="300000000" step="1000000" value="50000000">
+                            <small style="text-align: center; display: block; margin-top: 0.5rem; color: var(--text-light);">
+                                <span data-i18n="sim_min">Min</span>: Rp 1.000.000 - <span data-i18n="sim_max">Max</span>: Rp 300.000.000
+                            </small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tenor" data-i18n="sim_tenor">Tenor (Bulan)</label>
+                        <select id="tenor" required>
+                            <option value="6">6 Bulan</option>
+                            <option value="12">12 Bulan</option>
+                            <option value="18">18 Bulan</option>
+                            <option value="24" selected>24 Bulan</option>
+                        </select>
+                    </div>
+
+                    <div class="sim-buttons">
+                        <button type="button" class="btn btn-primary" id="calculateBtn" data-i18n="btn_calculate">
+                            <i class="fas fa-calculator"></i> Hitung Angsuran
+                        </button>
+                        <button type="button" class="btn btn-outline" style="color: var(--primary); border-color: var(--primary);" onclick="document.getElementById('apply').scrollIntoView({behavior: 'smooth'})" data-i18n="btn_apply_now">
+                            Ajukan Sekarang
+                        </button>
+                    </div>
+                </form>
+
+                <div class="sim-result" id="simResult">
+                    <div class="result-item">
+                        <small data-i18n="sim_monthly_payment">Estimasi Angsuran/Bulan</small>
+                        <strong id="monthlyPayment">Rp 0</strong>
+                    </div>
+                    <div class="result-item">
+                        <small data-i18n="sim_total_interest">Total Bunga</small>
+                        <strong id="totalInterest">Rp 0</strong>
+                    </div>
+                    <div class="result-item">
+                        <small data-i18n="sim_total_payment">Total Pembayaran</small>
+                        <strong id="totalPayment">Rp 0</strong>
+                    </div>
+                    <div class="disclaimer">
+                        <i class="fas fa-info-circle"></i> <span data-i18n="sim_disclaimer">*Hasil simulasi bersifat estimasi, dapat berubah setelah verifikasi</span>
+                    </div>
+                    <button class="btn btn-primary btn-large" onclick="document.getElementById('apply').scrollIntoView({behavior: 'smooth'})" data-i18n="btn_apply_this">
+                        Ajukan Pinjaman Ini
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="requirements" id="requirements">
+        <div class="container">
+            <h2 class="section-title" data-i18n="req_title">Persyaratan Pengajuan</h2>
+            <div class="req-grid">
+                <div class="req-card">
+                    <h3><i class="fas fa-user"></i> <span data-i18n="req_profile_title">Profil Diri (Peminjam)</span></h3>
+                    <ul>
+                        <li data-i18n="req_1">Warga Negara Indonesia</li>
+                        <li data-i18n="req_2">Usia 21-60 tahun</li>
+                        <li data-i18n="req_3">Status: Belum menikah / Menikah / Cerai</li>
+                        <li data-i18n="req_4">Tempat tinggal: Rumah sendiri, keluarga, atau kontrak</li>
+                        <li data-i18n="req_5">Profesi: Karyawan, PNS, atau Wiraswasta</li>
+                    </ul>
+                </div>
+                <div class="req-card">
+                    <h3><i class="fas fa-motorcycle"></i> <span data-i18n="req_vehicle_title">Profil Kendaraan</span></h3>
+                    <ul>
+                        <li data-i18n="req_6">Motor milik sendiri dengan BPKB asli</li>
+                        <li data-i18n="req_7">BPKB bisa atas nama sendiri, pasangan, atau orang lain</li>
+                        <li data-i18n="req_8">Usia kendaraan maks. 13 tahun (Min. Tahun 2012)</li>
+                        <li data-i18n="req_9">Merk motor Jepang</li>
+                        <li data-i18n="req_10">Pajak kendaraan tidak kedaluwarsa >4 tahun</li>
+                        <li data-i18n="req_11">Plat hitam (bukan plat merah)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="documents">
+                <h3><i class="fas fa-file-alt"></i> <span data-i18n="req_docs_title">Dokumen yang Perlu Disiapkan</span></h3>
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="doc_1">KTP Pemohon & Pasangan (jika menikah)</span>
+                    </div>
+                    <div class="doc-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="doc_2">Kartu Keluarga</span>
+                    </div>
+                    <div class="doc-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="doc_3">Rekening Listrik / PBB</span>
+                    </div>
+                    <div class="doc-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-i18n="doc_4">STNK / BPKB + Faktur Kendaraan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Table Section -->
+    <section class="info-table">
+        <div class="container">
+            <h2 class="section-title" data-i18n="info_title">Informasi Penting</h2>
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <td data-i18n="info_interest">Bunga Flat per Bulan</td>
+                        <td>2,25%</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="info_annual">Suku Bunga per Tahun</td>
+                        <td>27% - 29%</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="info_plafon">Plafon Pinjaman</td>
+                        <td data-i18n="info_plafon_val">Rp1 juta - 80% nilai kendaraan</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="info_process">Proses Verifikasi</td>
+                        <td data-i18n="info_process_val">1 Hari Kerja</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="info_domisili">Domisili</td>
+                        <td data-i18n="info_domisili_val">Seluruh Indonesia (kecuali Aceh)</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="info_tenor">Tenor</td>
+                        <td>6 - 24 Bulan</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="table-container" style="margin-top: 2rem;">
+                <h3 style="margin-bottom: 1.5rem; color: var(--primary);" data-i18n="example_title">Contoh Skema Angsuran</h3>
+                <table>
+                    <tr>
+                        <td data-i18n="ex_loan">Pinjaman</td>
+                        <td>Rp 10.000.000</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="ex_period">Jangka Waktu</td>
+                        <td>24 bulan</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="ex_interest">Bunga</td>
+                        <td>Rp 10.000.000 × 2,25% × 24 = Rp 5.400.000</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="ex_total">Total Pembayaran</td>
+                        <td>Rp 15.400.000</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="ex_monthly"><strong>Angsuran/Bulan</strong></td>
+                        <td><strong>Rp 642.000</strong></td>
+                    </tr>
+                </table>
+                <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-light);">
+                    <i class="fas fa-info-circle"></i> <span data-i18n="ex_disclaimer">*Simulasi hanya contoh, angka dapat berubah sesuai kebijakan & verifikasi</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-i18n="testi_title">Pengalaman Mereka Bersama Kami</h2>
+            <div class="testimonial-card">
+                <blockquote data-i18n="testi_quote">
+                    "Dulu kalau mau ngajuin modal usaha rasanya suka bingung deh mau kemana. Untung ada YourBrand Finance, sekarang prosesnya mudah dan cepat!"
+                </blockquote>
+                <cite>
+                    Erika Nurhayati
+                    <small data-i18n="testi_name">Pengusaha Salad Buah & Minuman Sehat</small>
+                </cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq_title">Pertanyaan yang Sering Diajukan</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span data-i18n="faq_1_q">Berapa minimal dan maksimal dana yang bisa dipinjam?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" data-i18n="faq_1_a">
+                        Dana yang bisa dipinjam mulai dari Rp1 juta hingga 80% dari nilai kendaraan.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span data-i18n="faq_2_q">Pinjaman BPKB Motor minimal tahun berapa?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" data-i18n="faq_2_a">
+                        Minimal tahun kendaraan 2012 dengan usia maksimal 13 tahun, merk motor Jepang.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span data-i18n="faq_3_q">Apakah BPKB bisa atas nama orang lain?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" data-i18n="faq_3_a">
+                        Bisa, dengan melampirkan bukti pembelian dan surat persetujuan dari pemilik BPKB.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span data-i18n="faq_4_q">Bagaimana cara mengajukan pinjaman?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" data-i18n="faq_4_a">
+                        Klik "Ajukan Sekarang", isi form online, lalu tim kami akan menghubungi Anda untuk proses selanjutnya.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="apply">
+        <div class="container">
+            <h2 data-i18n="cta_title">Siap Dapatkan Dana Tunai?</h2>
+            <p data-i18n="cta_subtitle">Syarat mudah, proses cepat, bunga kompetitif</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large" data-i18n="btn_apply_cta">
+                    <i class="fas fa-paper-plane"></i> Ajukan Sekarang
+                </button>
+                <button class="btn btn-outline btn-large" data-i18n="btn_consult">
+                    <i class="fas fa-comments"></i> Konsultasi Gratis
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YourBrand Finance</h3>
+                    <p data-i18n="footer_desc">Mitra keuangan tepercaya Anda sejak 1982. Berizin dan diawasi OJK.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_links">Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="footer_about">Tentang Kami</a></li>
+                        <li><a href="#" data-i18n="footer_products">Produk</a></li>
+                        <li><a href="#" data-i18n="footer_branches">Lokasi Cabang</a></li>
+                        <li><a href="#" data-i18n="footer_career">Karir</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_support">Bantuan</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="footer_faq">FAQ</a></li>
+                        <li><a href="#" data-i18n="footer_contact">Hubungi Kami</a></li>
+                        <li><a href="#" data-i18n="footer_privacy">Kebijakan Privasi</a></li>
+                        <li><a href="#" data-i18n="footer_terms">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_contact_title">Hubungi Kami</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 1500-XXX</li>
+                        <li><i class="fab fa-whatsapp"></i> 08xx-xxxx-xxxx</li>
+                        <li><i class="fas fa-envelope"></i> info@yourbrand.co.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PT YourBrand Finance Indonesia - <span data-i18n="footer_rights">Berizin dan Diawasi OJK</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="changeLanguage('id')" id="btn-id">ID</button>
+        <button class="lang-btn" onclick="changeLanguage('en')" id="btn-en">EN</button>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/6281234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Translations
+        const translations = {
+            id: {
+                nav_benefits: "Keunggulan",
+                nav_simulator: "Simulasi",
+                nav_requirements: "Persyaratan",
+                nav_faq: "FAQ",
+                nav_apply: "Ajukan Sekarang",
+                hero_title: "Butuh Dana Tunai Untuk Modal Usaha?",
+                hero_subtitle: "BFI Finance siap membantu Anda",
+                badge_1: "Pengajuan cepat disetujui",
+                badge_2: "Tenor panjang sampai 24 bulan",
+                btn_apply: "Ajukan Sekarang",
+                btn_simulate: "Hitung Simulasi",
+                trust_text: "Berizin dan diawasi oleh Otoritas Jasa Keuangan",
+                trust_title: "Perusahaan Pembiayaan Tepercaya di Indonesia",
+                trust_subtitle: "Lebih dari 40 tahun melayani masyarakat",
+                trust_1: "Sejak 1982 - Lebih dari 40 tahun hadir dan melayani",
+                trust_2: "Konsumen aktif telah memilih kami",
+                trust_3: "Cabang tersebar di seluruh Indonesia",
+                benefits_title: "Kenapa Harus di YourBrand Finance?",
+                benefits_subtitle: "Kami siap memenuhi kebutuhan keuangan Anda",
+                benefit_1_title: "Cair Tanpa Potongan",
+                benefit_1_desc: "Dapatkan dana penuh guna memenuhi kebutuhan Anda",
+                benefit_2_title: "Bunga Rendah",
+                benefit_2_desc: "Bunga flat 2,25% per bulan, suku bunga per tahun mulai 27%",
+                benefit_3_title: "Dana Cair Tinggi",
+                benefit_3_desc: "Pembiayaan mulai Rp1 juta hingga 80% dari nilai kendaraan",
+                steps_title: "Langkah-langkah Mudah Pengajuan",
+                steps_subtitle: "Proses Cepat dan Sederhana!",
+                step_1_title: "Isi Form Online",
+                step_1_desc: "Siapkan data jaminan aset dan data diri Anda",
+                step_2_title: "Kami Akan Menghubungi",
+                step_2_desc: "Konsultasi pinjaman dan penentuan tenor via Call Center",
+                step_3_title: "Survei & Validasi",
+                step_3_desc: "Tim kami lakukan survei dan cek kondisi kendaraan",
+                step_4_title: "Pencairan Dana",
+                step_4_desc: "Dana cair ke rekening Anda setelah persetujuan",
+                sim_title: "Simulasi Pinjaman BPKB Motor",
+                sim_subtitle: "Rencanakan Pembiayaan Anda — Gratis!",
+                sim_max_fund: "Pencairan Dana Hingga",
+                sim_domisili: "Alamat Domisili",
+                sim_select_domisili: "Pilih Provinsi",
+                sim_other: "Lainnya",
+                sim_vehicle: "Jenis Kendaraan",
+                sim_motor: "Motor",
+                sim_car: "Mobil",
+                sim_amount_needed: "Dana yang Dibutuhkan",
+                sim_min: "Min",
+                sim_max: "Max",
+                sim_tenor: "Tenor (Bulan)",
+                btn_calculate: "Hitung Angsuran",
+                btn_apply_now: "Ajukan Sekarang",
+                sim_monthly_payment: "Estimasi Angsuran/Bulan",
+                sim_total_interest: "Total Bunga",
+                sim_total_payment: "Total Pembayaran",
+                sim_disclaimer: "*Hasil simulasi bersifat estimasi, dapat berubah setelah verifikasi",
+                btn_apply_this: "Ajukan Pinjaman Ini",
+                req_title: "Persyaratan Pengajuan",
+                req_profile_title: "Profil Diri (Peminjam)",
+                req_1: "Warga Negara Indonesia",
+                req_2: "Usia 21-60 tahun",
+                req_3: "Status: Belum menikah / Menikah / Cerai",
+                req_4: "Tempat tinggal: Rumah sendiri, keluarga, atau kontrak",
+                req_5: "Profesi: Karyawan, PNS, atau Wiraswasta",
+                req_vehicle_title: "Profil Kendaraan",
+                req_6: "Motor milik sendiri dengan BPKB asli",
+                req_7: "BPKB bisa atas nama sendiri, pasangan, atau orang lain",
+                req_8: "Usia kendaraan maks. 13 tahun (Min. Tahun 2012)",
+                req_9: "Merk motor Jepang",
+                req_10: "Pajak kendaraan tidak kedaluwarsa >4 tahun",
+                req_11: "Plat hitam (bukan plat merah)",
+                req_docs_title: "Dokumen yang Perlu Disiapkan",
+                doc_1: "KTP Pemohon & Pasangan (jika menikah)",
+                doc_2: "Kartu Keluarga",
+                doc_3: "Rekening Listrik / PBB",
+                doc_4: "STNK / BPKB + Faktur Kendaraan",
+                info_title: "Informasi Penting",
+                info_interest: "Bunga Flat per Bulan",
+                info_annual: "Suku Bunga per Tahun",
+                info_plafon: "Plafon Pinjaman",
+                info_plafon_val: "Rp1 juta - 80% nilai kendaraan",
+                info_process: "Proses Verifikasi",
+                info_process_val: "1 Hari Kerja",
+                info_domisili: "Domisili",
+                info_domisili_val: "Seluruh Indonesia (kecuali Aceh)",
+                info_tenor: "Tenor",
+                example_title: "Contoh Skema Angsuran",
+                ex_loan: "Pinjaman",
+                ex_period: "Jangka Waktu",
+                ex_interest: "Bunga",
+                ex_total: "Total Pembayaran",
+                ex_monthly: "Angsuran/Bulan",
+                ex_disclaimer: "*Simulasi hanya contoh, angka dapat berubah sesuai kebijakan & verifikasi",
+                testi_title: "Pengalaman Mereka Bersama Kami",
+                testi_quote: "Dulu kalau mau ngajuin modal usaha rasanya suka bingung deh mau kemana. Untung ada YourBrand Finance, sekarang prosesnya mudah dan cepat!",
+                testi_name: "Pengusaha Salad Buah & Minuman Sehat",
+                faq_title: "Pertanyaan yang Sering Diajukan",
+                faq_1_q: "Berapa minimal dan maksimal dana yang bisa dipinjam?",
+                faq_1_a: "Dana yang bisa dipinjam mulai dari Rp1 juta hingga 80% dari nilai kendaraan.",
+                faq_2_q: "Pinjaman BPKB Motor minimal tahun berapa?",
+                faq_2_a: "Minimal tahun kendaraan 2012 dengan usia maksimal 13 tahun, merk motor Jepang.",
+                faq_3_q: "Apakah BPKB bisa atas nama orang lain?",
+                faq_3_a: "Bisa, dengan melampirkan bukti pembelian dan surat persetujuan dari pemilik BPKB.",
+                faq_4_q: "Bagaimana cara mengajukan pinjaman?",
+                faq_4_a: "Klik \"Ajukan Sekarang\", isi form online, lalu tim kami akan menghubungi Anda untuk proses selanjutnya.",
+                cta_title: "Siap Dapatkan Dana Tunai?",
+                cta_subtitle: "Syarat mudah, proses cepat, bunga kompetitif",
+                btn_apply_cta: "Ajukan Sekarang",
+                btn_consult: "Konsultasi Gratis",
+                footer_desc: "Mitra keuangan tepercaya Anda sejak 1982. Berizin dan diawasi OJK.",
+                footer_links: "Tautan Cepat",
+                footer_about: "Tentang Kami",
+                footer_products: "Produk",
+                footer_branches: "Lokasi Cabang",
+                footer_career: "Karir",
+                footer_support: "Bantuan",
+                footer_faq: "FAQ",
+                footer_contact: "Hubungi Kami",
+                footer_privacy: "Kebijakan Privasi",
+                footer_terms: "Syarat & Ketentuan",
+                footer_contact_title: "Hubungi Kami",
+                footer_rights: "Berizin dan Diawasi OJK"
+            },
+            en: {
+                nav_benefits: "Benefits",
+                nav_simulator: "Simulator",
+                nav_requirements: "Requirements",
+                nav_faq: "FAQ",
+                nav_apply: "Apply Now",
+                hero_title: "Need Cash for Business Capital?",
+                hero_subtitle: "YourBrand Finance is ready to help you",
+                badge_1: "Quick approval",
+                badge_2: "Tenor up to 24 months",
+                btn_apply: "Apply Now",
+                btn_simulate: "Calculate Simulation",
+                trust_text: "Licensed and supervised by Financial Services Authority",
+                trust_title: "Trusted Financing Company in Indonesia",
+                trust_subtitle: "Serving the community for over 40 years",
+                trust_1: "Since 1982 - Over 40 years of service",
+                trust_2: "Active customers have chosen us",
+                trust_3: "Branches spread across Indonesia",
+                benefits_title: "Why Choose YourBrand Finance?",
+                benefits_subtitle: "We are ready to meet your financial needs",
+                benefit_1_title: "Full Disbursement",
+                benefit_1_desc: "Get full funds to meet your needs",
+                benefit_2_title: "Low Interest",
+                benefit_2_desc: "Flat rate 2.25% per month, annual interest rate from 27%",
+                benefit_3_title: "High Funding",
+                benefit_3_desc: "Financing from Rp1 million to 80% of vehicle value",
+                steps_title: "Easy Application Steps",
+                steps_subtitle: "Fast and Simple Process!",
+                step_1_title: "Fill Online Form",
+                step_1_desc: "Prepare your asset collateral and personal data",
+                step_2_title: "We Will Contact You",
+                step_2_desc: "Loan consultation and tenor determination via Call Center",
+                step_3_title: "Survey & Validation",
+                step_3_desc: "Our team will survey and check vehicle condition",
+                step_4_title: "Fund Disbursement",
+                step_4_desc: "Funds transferred to your account after approval",
+                sim_title: "Motorcycle BPKB Loan Simulation",
+                sim_subtitle: "Plan Your Financing — Free!",
+                sim_max_fund: "Fund Disbursement Up To",
+                sim_domisili: "Domicile Address",
+                sim_select_domisili: "Select Province",
+                sim_other: "Others",
+                sim_vehicle: "Vehicle Type",
+                sim_motor: "Motorcycle",
+                sim_car: "Car",
+                sim_amount_needed: "Funds Needed",
+                sim_min: "Min",
+                sim_max: "Max",
+                sim_tenor: "Tenor (Months)",
+                btn_calculate: "Calculate Installment",
+                btn_apply_now: "Apply Now",
+                sim_monthly_payment: "Estimated Monthly Payment",
+                sim_total_interest: "Total Interest",
+                sim_total_payment: "Total Payment",
+                sim_disclaimer: "*Simulation results are estimates, subject to change after verification",
+                btn_apply_this: "Apply for This Loan",
+                req_title: "Application Requirements",
+                req_profile_title: "Personal Profile (Borrower)",
+                req_1: "Indonesian Citizen",
+                req_2: "Age 21-60 years",
+                req_3: "Status: Single / Married / Divorced",
+                req_4: "Residence: Own house, family, or contract",
+                req_5: "Occupation: Employee, Civil Servant, or Entrepreneur",
+                req_vehicle_title: "Vehicle Profile",
+                req_6: "Own motorcycle with original BPKB",
+                req_7: "BPKB can be on your name, spouse, or others",
+                req_8: "Vehicle age max. 13 years (Min. Year 2012)",
+                req_9: "Japanese motorcycle brand",
+                req_10: "Vehicle tax not expired >4 years",
+                req_11: "Black plate (not red plate)",
+                req_docs_title: "Documents to Prepare",
+                doc_1: "Applicant & Spouse ID Card (if married)",
+                doc_2: "Family Card",
+                doc_3: "Electricity Bill / Property Tax",
+                doc_4: "STNK / BPKB + Vehicle Invoice",
+                info_title: "Important Information",
+                info_interest: "Flat Interest per Month",
+                info_annual: "Annual Interest Rate",
+                info_plafon: "Loan Plafond",
+                info_plafon_val: "Rp1 million - 80% of vehicle value",
+                info_process: "Verification Process",
+                info_process_val: "1 Working Day",
+                info_domisili: "Domicile",
+                info_domisili_val: "All Indonesia (except Aceh)",
+                info_tenor: "Tenor",
+                example_title: "Example Payment Scheme",
+                ex_loan: "Loan",
+                ex_period: "Period",
+                ex_interest: "Interest",
+                ex_total: "Total Payment",
+                ex_monthly: "Monthly Installment",
+                ex_disclaimer: "*Simulation is an example, figures may change according to policy & verification",
+                testi_title: "Their Experience With Us",
+                testi_quote: "I used to be confused about where to apply for business capital. Fortunately, there's YourBrand Finance, now the process is easy and fast!",
+                testi_name: "Salad Fruit & Healthy Drinks Entrepreneur",
+                faq_title: "Frequently Asked Questions",
+                faq_1_q: "What is the minimum and maximum loan amount?",
+                faq_1_a: "Loans range from Rp1 million to 80% of the vehicle value.",
+                faq_2_q: "What is the minimum year for motorcycle BPKB loans?",
+                faq_2_a: "Minimum vehicle year 2012 with maximum age of 13 years, Japanese motorcycle brand.",
+                faq_3_q: "Can the BPKB be on someone else's name?",
+                faq_3_a: "Yes, by attaching proof of purchase and approval letter from the BPKB owner.",
+                faq_4_q: "How to apply for a loan?",
+                faq_4_a: "Click \"Apply Now\", fill out the online form, then our team will contact you for the next process.",
+                cta_title: "Ready to Get Cash?",
+                cta_subtitle: "Easy requirements, fast process, competitive interest",
+                btn_apply_cta: "Apply Now",
+                btn_consult: "Free Consultation",
+                footer_desc: "Your trusted financial partner since 1982. Licensed and supervised by OJK.",
+                footer_links: "Quick Links",
+                footer_about: "About Us",
+                footer_products: "Products",
+                footer_branches: "Branch Locations",
+                footer_career: "Career",
+                footer_support: "Support",
+                footer_faq: "FAQ",
+                footer_contact: "Contact Us",
+                footer_privacy: "Privacy Policy",
+                footer_terms: "Terms & Conditions",
+                footer_contact_title: "Contact Us",
+                footer_rights: "Licensed and Supervised by OJK"
+            }
+        };
+
+        let currentLang = 'id';
+
+        function changeLanguage(lang) {
+            currentLang = lang;
+
+            // Update buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(`btn-${lang}`).classList.add('active');
+
+            // Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+        }
+
+        // Loan Calculator
+        const loanAmountInput = document.getElementById('loanAmount');
+        const loanAmountDisplay = document.getElementById('loanAmountDisplay');
+        const calculateBtn = document.getElementById('calculateBtn');
+        const simResult = document.getElementById('simResult');
+
+        // Format currency
+        function formatCurrency(amount) {
+            return 'Rp ' + amount.toLocaleString('id-ID');
+        }
+
+        // Update range display
+        loanAmountInput.addEventListener('input', function() {
+            loanAmountDisplay.textContent = formatCurrency(parseInt(this.value));
+        });
+
+        // Calculate loan
+        calculateBtn.addEventListener('click', function() {
+            const loanAmount = parseInt(document.getElementById('loanAmount').value);
+            const tenor = parseInt(document.getElementById('tenor').value);
+            const interestRate = 0.0225; // 2.25% per month
+
+            // Calculate using flat interest
+            const totalInterest = loanAmount * interestRate * tenor;
+            const totalPayment = loanAmount + totalInterest;
+            const monthlyPayment = totalPayment / tenor;
+
+            // Display results
+            document.getElementById('monthlyPayment').textContent = formatCurrency(Math.round(monthlyPayment));
+            document.getElementById('totalInterest').textContent = formatCurrency(Math.round(totalInterest));
+            document.getElementById('totalPayment').textContent = formatCurrency(Math.round(totalPayment));
+
+            // Show result section
+            simResult.classList.add('show');
+            simResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        // FAQ Toggle
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Open clicked item if it wasn't active
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', function() {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '100%';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.background = 'white';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.padding = '1rem';
+            navLinks.style.boxShadow = '0 4px 6px rgba(0,0,0,0.1)';
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 4px 6px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Form validation
+        document.getElementById('loanSimulator').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert(currentLang === 'id' ? 'Terima kasih! Tim kami akan menghubungi Anda.' : 'Thank you! Our team will contact you.');
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.benefit-card, .step-card, .trust-card, .req-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
